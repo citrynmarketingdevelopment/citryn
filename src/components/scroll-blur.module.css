@@ -1,0 +1,39 @@
+/* Narrow overlapping masks graduate from clear glass to a soft defocused edge.
+   Keep the parent free of filters/isolation so each layer samples page content. */
+.scrollBlur {
+  position:fixed;
+  /* Overscan the viewport edge so fractional pixels cannot expose a clear seam. */
+  inset:auto 0 -4px;
+  height:114px;
+  height:calc(min(110px,18svh) + 4px);
+  z-index:var(--layer-scroll-blur);
+  pointer-events:none;
+  user-select:none;
+  opacity:0;
+  visibility:hidden;
+  transform:translateY(100%);
+  transition:opacity var(--motion-rest) var(--motion-ease),transform var(--motion-rest) var(--motion-ease),visibility var(--motion-rest);
+}
+
+.scrollBlur[data-visible="true"] {
+  opacity:1;
+  visibility:visible;
+  transform:translateY(0);
+}
+
+.layer { position:absolute; inset:0; }
+.definitions { position:absolute; width:0; height:0; }
+
+/* Keep focused links readable even if keyboard scrolling places them at the edge. */
+:global(body:has(:focus-visible)) .scrollBlur {
+  opacity:0;
+  visibility:hidden;
+}
+
+@media (max-width:767px) { .scrollBlur { height:calc(min(88px,15svh) + 4px); } }
+@media (prefers-reduced-transparency:reduce), (forced-colors:active), print {
+  .scrollBlur { display:none; }
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) {
+  .scrollBlur { display:none; }
+}

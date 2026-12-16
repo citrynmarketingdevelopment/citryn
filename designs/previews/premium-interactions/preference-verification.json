@@ -1,0 +1,55 @@
+{
+  "reducedMotion": {
+    "steps": [
+      {
+        "id": "scenario_start",
+        "status": "completed"
+      },
+      {
+        "id": "booking",
+        "status": "completed"
+      },
+      {
+        "id": "end",
+        "status": "completed"
+      }
+    ],
+    "pageErrors": [],
+    "paused": true,
+    "visibleTabPOS": true,
+    "oneAccessiblePanel": true
+  },
+  "persistedPause": {
+    "steps": [
+      {
+        "id": "scenario_start",
+        "status": "completed",
+        "error": null
+      },
+      {
+        "id": "booking",
+        "status": "completed",
+        "error": null
+      },
+      {
+        "id": "home",
+        "status": "completed",
+        "error": null
+      }
+    ],
+    "pageErrors": [],
+    "paused": true,
+    "overviewSelected": true,
+    "manualCarousel": true,
+    "oneAccessiblePanel": true
+  },
+  "serverRender": {
+    "hero": true,
+    "onyx": true,
+    "faq": true,
+    "revealWrappersInitiallyVisible": true
+  },
+  "limitations": [
+    "Touch hardware and OS-level reduced-transparency emulation were not exercised. Pointer capability and reduced-transparency fallbacks were reviewed in the implementation."
+  ]
+}

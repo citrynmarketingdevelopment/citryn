@@ -1,0 +1,10 @@
+{
+  "meanColorChangeOver6Seconds": 15.392592592592592,
+  "reducedMotionColorChange": 0,
+  "mobileOverflow": false,
+  "dark": {
+    "ready": "true",
+    "running": "true"
+  },
+  "errors": []
+}

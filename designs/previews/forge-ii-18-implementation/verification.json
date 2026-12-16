@@ -1,0 +1,333 @@
+{
+  "review": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 910,
+          "scroll": 913,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 680,
+          "scroll": 683,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 762,
+          "scroll": 765,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 668,
+          "scroll": 671,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 755,
+          "scroll": 758,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 859,
+          "scroll": 862,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 627,
+          "scroll": 629,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 720,
+          "scroll": 722,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 647,
+          "scroll": 649,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 722,
+          "scroll": 724,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 1.78125
+        },
+        {
+          "name": "Booking",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 910,
+          "scroll": 913,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 680,
+          "scroll": 683,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 762,
+          "scroll": 765,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 668,
+          "scroll": 671,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 755,
+          "scroll": 758,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 859,
+          "scroll": 862,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 627,
+          "scroll": 629,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 720,
+          "scroll": 722,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 647,
+          "scroll": 649,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 722,
+          "scroll": 724,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 1.78125
+        },
+        {
+          "name": "Booking",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "heights": [
+        {
+          "name": "Overview",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "SMS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Newsletters",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "Booking",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        },
+        {
+          "name": "POS",
+          "h": 530,
+          "scroll": 533,
+          "wide": false,
+          "contentBottom": 0
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

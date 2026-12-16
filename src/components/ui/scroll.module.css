@@ -1,0 +1,31 @@
+/* Shared scroll-driven primitives. Every enhanced state has a static, fully readable fallback. */
+
+/* ScrollStatement */
+.statement { max-width:1120px; font-size:clamp(32px,4.4vw,64px); font-weight:500; letter-spacing:-.045em; line-height:1.1; text-wrap:balance; }
+
+/* ScrollStory: interleaved list by default. */
+.story { position:relative; display:grid; gap:28px; }
+.step { position:relative; min-width:0; }
+.stepEyebrow { display:flex; align-items:center; gap:12px; font-size:12px; font-weight:500; letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+.stepEyebrow span { display:inline-grid; place-items:center; min-width:34px; height:24px; padding:0 8px; border-radius:999px; font-variant-numeric:tabular-nums; letter-spacing:.08em; background:var(--tile-bg); box-shadow:inset 0 0 0 1px var(--tile-line); }
+.step h3 { margin:16px 0 14px; font-size:clamp(28px,3.2vw,46px); font-weight:500; letter-spacing:-.045em; line-height:1.06; text-wrap:balance; }
+.step>p:not(.stepEyebrow) { max-width:470px; font-size:18px; line-height:1.6; color:var(--muted); }
+.step>a { margin-top:10px; font-size:15px; font-weight:500; color:var(--accent); }
+.visual { min-width:0; }
+.visual+.step { margin-top:36px; }
+
+/* Desktop: steps scroll past a sticky visual. One grid area holds every visual; only the active one shows. */
+.story[data-enhanced="true"] { grid-template-columns:minmax(0,5fr) minmax(0,7fr); column-gap:clamp(48px,6vw,104px); row-gap:0; }
+.story[data-enhanced="true"] .step { grid-column:1; grid-row:var(--row); min-height:76svh; margin:0; display:flex; flex-direction:column; justify-content:center; align-items:flex-start; padding-left:44px; opacity:.26; transition:opacity var(--motion-rest) var(--motion-ease); }
+.story[data-enhanced="true"] .step[data-active="true"] { opacity:1; }
+.story[data-enhanced="true"] .step::before { content:""; position:absolute; top:50%; left:1px; width:12px; height:12px; margin-top:-6px; border-radius:50%; background:var(--bg); box-shadow:inset 0 0 0 2px var(--track); transition:background-color var(--motion-rest) var(--motion-ease),box-shadow var(--motion-rest) var(--motion-ease); }
+.story[data-enhanced="true"] .step[data-active="true"]::before { background:var(--brand-gold); box-shadow:inset 0 0 0 2px var(--accent),0 0 0 6px rgb(242 205 77 / .18),0 0 24px rgb(242 205 77 / .5); }
+.story[data-enhanced="true"] .visual { grid-column:2; grid-row:1 / span var(--count); position:sticky; top:max(156px,calc(50svh - 290px)); align-self:start; height:min(580px,calc(100svh - 196px)); opacity:0; visibility:hidden; transform:translateY(28px) scale(.965); transition:opacity var(--motion-rest) var(--motion-ease),transform 560ms var(--motion-ease),visibility 0s linear var(--motion-rest); }
+.story[data-enhanced="true"] .visual[data-active="true"] { opacity:1; visibility:visible; transform:none; transition-delay:0s; }
+.story[data-enhanced="true"] .visual>* { height:100%; }
+.rail { position:absolute; top:0; bottom:0; left:6px; width:2px; border-radius:2px; background:var(--track); pointer-events:none; }
+.railFill { position:absolute; inset:0; border-radius:inherit; transform-origin:50% 0; background:linear-gradient(180deg,var(--brand-gold),var(--accent)); }
+
+@media (prefers-reduced-motion:reduce) { .statement>span { opacity:1 !important; } }
+:global([data-paused="true"]) .statement>span { opacity:1 !important; }
+@media print { .statement>span,.story .step,.story .visual { opacity:1 !important; visibility:visible !important; } .story .visual { position:static !important; } }

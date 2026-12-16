@@ -1,0 +1,2366 @@
+[
+  {
+    "id": "X7X5E",
+    "sections": [
+      {
+        "id": "SISXa",
+        "name": "Centered hero / fan of printed work",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 28,
+            "parent": "Liquid glass navigation"
+          },
+          {
+            "text": "Services",
+            "size": 14,
+            "parent": "Services menu"
+          },
+          {
+            "text": "ONYX",
+            "size": 14,
+            "parent": "ONYX menu"
+          },
+          {
+            "text": "Company",
+            "size": 14,
+            "parent": "Company menu"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Contact menu"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "Friendly team, clear communication, and a quick follow-up.",
+            "size": 19,
+            "parent": "Fan / sample review A"
+          },
+          {
+            "text": "Customer name",
+            "size": 14,
+            "parent": "Who"
+          },
+          {
+            "text": "Responded",
+            "size": 12,
+            "parent": "Status"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "Great service overall. Scheduling took a little longer.",
+            "size": 19,
+            "parent": "Fan / sample review B"
+          },
+          {
+            "text": "Customer name",
+            "size": 14,
+            "parent": "Who"
+          },
+          {
+            "text": "Responded",
+            "size": 12,
+            "parent": "Status"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "They listened, explained every option, and followed through.",
+            "size": 19,
+            "parent": "Fan / sample review C"
+          },
+          {
+            "text": "Customer name",
+            "size": 14,
+            "parent": "Who"
+          },
+          {
+            "text": "Responded",
+            "size": 12,
+            "parent": "Status"
+          },
+          {
+            "text": "REPUTATION MANAGEMENT",
+            "size": 12,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Reputation Management\nin Bakersfield, CA",
+            "size": 88,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Your reputation is the lifeblood of your business. People make decisions based on the reviews that other clients or patients leave for your business.",
+            "size": 20,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "See What We Do ↓",
+            "size": 15,
+            "parent": "Actions"
+          }
+        ]
+      },
+      {
+        "id": "qNacJ",
+        "name": "What we design / deliverables index",
+        "texts": [
+          {
+            "text": "WHAT WE DO",
+            "size": 12,
+            "parent": "Header"
+          },
+          {
+            "text": "Get more reviews\nin Bakersfield, CA",
+            "size": 56,
+            "parent": "Header"
+          },
+          {
+            "text": "01",
+            "size": 13,
+            "parent": "Row / New reviews"
+          },
+          {
+            "text": "New reviews",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Constantly pushing new reviews.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "02",
+            "size": 13,
+            "parent": "Row / Every review answered / selected"
+          },
+          {
+            "text": "Every review answered",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Responding to all reviews, good or bad.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "03",
+            "size": 13,
+            "parent": "Row / Multiple platforms"
+          },
+          {
+            "text": "Multiple platforms",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Strategized concepts to gain more reviews across multiple platforms.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "04",
+            "size": 13,
+            "parent": "Row / A high standard"
+          },
+          {
+            "text": "A high standard",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Your reputation, always maintained at its highest level.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "The team followed up quickly and kept us informed the whole way.",
+            "size": 16,
+            "parent": "Sample review / five stars"
+          },
+          {
+            "text": "Customer name  ·  Sample review",
+            "size": 13,
+            "parent": "Sample review / five stars"
+          },
+          {
+            "text": "RESPONSE FROM YOUR BUSINESS",
+            "size": 12,
+            "parent": "Business response"
+          },
+          {
+            "text": "Thank you for taking the time to share this. We’re glad the follow-up helped.",
+            "size": 15,
+            "parent": "Business response"
+          },
+          {
+            "text": "Good result, but the wait was longer than we expected.",
+            "size": 16,
+            "parent": "Sample review / three stars"
+          },
+          {
+            "text": "Customer name  ·  Sample review",
+            "size": 13,
+            "parent": "Sample review / three stars"
+          },
+          {
+            "text": "RESPONSE FROM YOUR BUSINESS",
+            "size": 12,
+            "parent": "Business response"
+          },
+          {
+            "text": "Thanks for the honest feedback. We’d like to make this right, so please reach out to us directly.",
+            "size": 15,
+            "parent": "Business response"
+          },
+          {
+            "text": "02 / Every review answered",
+            "size": 14,
+            "parent": "Preview caption"
+          },
+          {
+            "text": "Interface concept with sample content.",
+            "size": 13,
+            "parent": "Preview caption"
+          }
+        ]
+      },
+      {
+        "id": "S9sPyY",
+        "name": "Statement band / source sentence",
+        "texts": [
+          {
+            "text": "Reputation is always the",
+            "size": 64,
+            "parent": "Line 1"
+          },
+          {
+            "text": "first and last",
+            "size": 64,
+            "parent": "Line 1"
+          },
+          {
+            "text": "place they check before engaging in business.",
+            "size": 64,
+            "parent": "Line 2"
+          }
+        ]
+      },
+      {
+        "id": "aQFKo",
+        "name": "Your reputation is protected / glass quote split",
+        "texts": [
+          {
+            "text": "Every review gets a response, good or bad.",
+            "size": 40,
+            "parent": "Quote glass card / chrome rim"
+          },
+          {
+            "text": "How Citryn protects your reputation",
+            "size": 14,
+            "parent": "Quote glass card / chrome rim"
+          },
+          {
+            "text": "Decorative composition. Reviews shown elsewhere on this page are samples.",
+            "size": 13,
+            "parent": "Image column"
+          },
+          {
+            "text": "REPUTATION MANAGEMENT COMPANY IN BAKERSFIELD, CA",
+            "size": 12,
+            "parent": "Text column"
+          },
+          {
+            "text": "Your Reputation is\nProtected with Citryn",
+            "size": 64,
+            "parent": "Text column"
+          },
+          {
+            "text": "Ensuring that your reputation is always maintained at its highest level is the most important part of long-term success.",
+            "size": 28,
+            "parent": "Text column"
+          },
+          {
+            "text": "Our team ensures that your reputation is always kept to a high standard by constantly pushing new reviews and responding to all reviews, good or bad.",
+            "size": 19,
+            "parent": "Text column"
+          },
+          {
+            "text": "Our team delivers and executes strategized concepts to gain more reviews across multiple platforms to ensure that you are always shining as a business.",
+            "size": 17,
+            "parent": "Text column"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          }
+        ]
+      },
+      {
+        "id": "ziiUf",
+        "name": "Our Process / pinned heading + vertical steps",
+        "texts": [
+          {
+            "text": "HOW WE WORK",
+            "size": 12,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Our Process",
+            "size": 72,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Four steps from the first meeting to ongoing growth.",
+            "size": 18,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "01",
+            "size": 15,
+            "parent": "Step / Discovery"
+          },
+          {
+            "text": "Discovery",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "An initial meeting will be scheduled to discover your goals and objectives for growing your business, while also discussing possibilities that your business could expect in the near future.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "02",
+            "size": 15,
+            "parent": "Step / Proposal"
+          },
+          {
+            "text": "Proposal",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will present you with a customized strategic road map outlining all routes to ensure that together we achieve success. We will clearly quantify specific details for strategy, implementation, and costs.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "03",
+            "size": 15,
+            "parent": "Step / Onboarding"
+          },
+          {
+            "text": "Onboarding",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will onboard your business across every platform needed to ensure a successful partnership. We will work closely with you to determine what success means for you, develop clarity on your target audience, and identify your competitors.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "04",
+            "size": 15,
+            "parent": "Step / Grow"
+          },
+          {
+            "text": "Grow",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "The long-haul work now begins as we continue to grow your business through digital channels. Our team will establish your marketing goals and develop trust through open communication with all members of your marketing team.",
+            "size": 17,
+            "parent": "Content"
+          }
+        ]
+      },
+      {
+        "id": "B6sm9",
+        "name": "Approved Forge closing invitation",
+        "texts": [
+          {
+            "text": "What are you\nready to build?",
+            "size": 80,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Bring the idea, the challenge, or the next goal. Let’s talk about where to take it.",
+            "size": 19,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 15,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 15,
+            "parent": "Get a Quote • liquid glass button"
+          }
+        ]
+      },
+      {
+        "id": "a1UmK",
+        "name": "Approved Forge footer",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 56,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Creative expertise.\nPractical technology.\n\n4100 Truxtun Ave, Suite 100\nBakersfield, CA 93309\n(661) 333-9351",
+            "size": 18,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Services",
+            "size": 16,
+            "parent": "Services"
+          },
+          {
+            "text": "Websites",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "App & Software Development",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Branding & Design",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Social & Content",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "SEO & Visibility",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Paid Media & Campaigns",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "ONYX",
+            "size": 16,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Product overview",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "SMS & Newsletters",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Booking & POS",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Talk About ONYX",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Company",
+            "size": 16,
+            "parent": "Company"
+          },
+          {
+            "text": "About Citryn",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Our approach",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "© 2026 Citryn Marketing",
+            "size": 13,
+            "parent": "Approved Forge footer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "yA2ZH",
+    "sections": [
+      {
+        "id": "XD6ZI",
+        "name": "Centered hero / fan of printed work",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 28,
+            "parent": "Liquid glass navigation"
+          },
+          {
+            "text": "Services",
+            "size": 14,
+            "parent": "Services menu"
+          },
+          {
+            "text": "ONYX",
+            "size": 14,
+            "parent": "ONYX menu"
+          },
+          {
+            "text": "Company",
+            "size": 14,
+            "parent": "Company menu"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Contact menu"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "yourbrand",
+            "size": 14,
+            "parent": "Account"
+          },
+          {
+            "text": "Sample post",
+            "size": 12,
+            "parent": "Account"
+          },
+          {
+            "text": "yourbrand",
+            "size": 14,
+            "parent": "Account"
+          },
+          {
+            "text": "Sample post",
+            "size": 12,
+            "parent": "Account"
+          },
+          {
+            "text": "yourbrand",
+            "size": 14,
+            "parent": "Account"
+          },
+          {
+            "text": "Sample post",
+            "size": 12,
+            "parent": "Account"
+          },
+          {
+            "text": "SOCIAL MEDIA MARKETING & DEVELOPMENT",
+            "size": 12,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Social Media Marketing\nin Bakersfield, CA",
+            "size": 88,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "We produce eye-catching media that defines your brand’s digital presence.",
+            "size": 20,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Browse What We Produce ↓",
+            "size": 15,
+            "parent": "Actions"
+          }
+        ]
+      },
+      {
+        "id": "Ea8hp",
+        "name": "What we design / deliverables index",
+        "texts": [
+          {
+            "text": "WHAT WE PRODUCE",
+            "size": 12,
+            "parent": "Header"
+          },
+          {
+            "text": "Social media agency\nfor your brand.",
+            "size": 56,
+            "parent": "Header"
+          },
+          {
+            "text": "01",
+            "size": 13,
+            "parent": "Row / Reels"
+          },
+          {
+            "text": "Reels",
+            "size": 34,
+            "parent": "Row / Reels"
+          },
+          {
+            "text": "02",
+            "size": 13,
+            "parent": "Row / Stories"
+          },
+          {
+            "text": "Stories",
+            "size": 34,
+            "parent": "Row / Stories"
+          },
+          {
+            "text": "03",
+            "size": 13,
+            "parent": "Row / Promotions"
+          },
+          {
+            "text": "Promotions",
+            "size": 34,
+            "parent": "Row / Promotions"
+          },
+          {
+            "text": "04",
+            "size": 13,
+            "parent": "Row / Posting schedules"
+          },
+          {
+            "text": "Posting schedules",
+            "size": 34,
+            "parent": "Row / Posting schedules"
+          },
+          {
+            "text": "05",
+            "size": 13,
+            "parent": "Row / On-location photos"
+          },
+          {
+            "text": "On-location photos",
+            "size": 34,
+            "parent": "Row / On-location photos"
+          },
+          {
+            "text": "06",
+            "size": 13,
+            "parent": "Row / Graphic design / selected"
+          },
+          {
+            "text": "Graphic design",
+            "size": 34,
+            "parent": "Row / Graphic design / selected"
+          },
+          {
+            "text": "07",
+            "size": 13,
+            "parent": "Row / Video production"
+          },
+          {
+            "text": "Video production",
+            "size": 34,
+            "parent": "Row / Video production"
+          },
+          {
+            "text": "08",
+            "size": 13,
+            "parent": "Row / Engagement"
+          },
+          {
+            "text": "Engagement",
+            "size": 34,
+            "parent": "Row / Engagement"
+          },
+          {
+            "text": "06 / Graphic design",
+            "size": 14,
+            "parent": "Preview caption"
+          },
+          {
+            "text": "Illustrative design study, not client work.",
+            "size": 13,
+            "parent": "Preview caption"
+          }
+        ]
+      },
+      {
+        "id": "hjWsl",
+        "name": "Statement band / source heading",
+        "texts": [
+          {
+            "text": "Reach markets that were once",
+            "size": 72,
+            "parent": "Line 1"
+          },
+          {
+            "text": "unimaginable.",
+            "size": 72,
+            "parent": "Line 2"
+          }
+        ]
+      },
+      {
+        "id": "FV6qw",
+        "name": "Social media services / feed concept split",
+        "texts": [
+          {
+            "text": "yourbrand",
+            "size": 15,
+            "parent": "Account"
+          },
+          {
+            "text": "Sample feed",
+            "size": 12,
+            "parent": "Account"
+          },
+          {
+            "text": "Posts",
+            "size": 12,
+            "parent": "Chip / Posts"
+          },
+          {
+            "text": "Reels",
+            "size": 12,
+            "parent": "Chip / Reels"
+          },
+          {
+            "text": "Stories",
+            "size": 12,
+            "parent": "Chip / Stories"
+          },
+          {
+            "text": "Illustrative feed concept using design studies, not client work.",
+            "size": 13,
+            "parent": "Image column"
+          },
+          {
+            "text": "SOCIAL MEDIA DESIGNERS IN BAKERSFIELD, CA",
+            "size": 12,
+            "parent": "Text column"
+          },
+          {
+            "text": "We offer social media\nmarketing services.",
+            "size": 64,
+            "parent": "Text column"
+          },
+          {
+            "text": "Reels, stories, promotions, and optimal posting schedules for your business are all tracked and analyzed.",
+            "size": 28,
+            "parent": "Text column"
+          },
+          {
+            "text": "Citryn’s Social Media Development Team of designers is in the trenches every day, developing new techniques to utilize and provide you with an advantage over the competition. Our team will visit your location to ensure authentic photos of your staff, clients, and business are represented in your feed, along with all the information pertinent to your business success.",
+            "size": 19,
+            "parent": "Text column"
+          },
+          {
+            "text": "From graphic design to video production to engagement, our team pushes your brand out to the audiences your business serves with the professionalism and trust your company and clients expect.",
+            "size": 17,
+            "parent": "Text column"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          }
+        ]
+      },
+      {
+        "id": "TFyYE",
+        "name": "Challenge and solution / two glass cards over imagery",
+        "texts": [
+          {
+            "text": "YOU PROVIDE A CHALLENGE",
+            "size": 12,
+            "parent": "Challenge glass card / chrome rim"
+          },
+          {
+            "text": "You Provide\na Challenge",
+            "size": 52,
+            "parent": "Challenge glass card / chrome rim"
+          },
+          {
+            "text": "Social media has replaced the newspaper as the leading source of public information. It is the go-to source for people searching for information, articles, suggestions, and the next big inspirational idea. The way businesses interact with the public has gone digital, which has provided businesses with the opportunity to reach audience numbers that were once unimaginable.",
+            "size": 17,
+            "parent": "Challenge glass card / chrome rim"
+          },
+          {
+            "text": "WE PROVIDE A SOLUTION",
+            "size": 12,
+            "parent": "Solution glass card / chrome rim"
+          },
+          {
+            "text": "We Provide\na Solution",
+            "size": 52,
+            "parent": "Solution glass card / chrome rim"
+          },
+          {
+            "text": "Marketing is handled differently at Citryn. Each client and campaign is unique from one another, and the results of our customized processes are well proven. Our clients have grown with us for many years and our team has grown more knowledgeable across digital platforms. By using A/B testing and curating our own unique formulas, we have gained advantages over our competitors and used those gains to help our clients thrive. Digital marketing is always evolving, and so is Citryn.",
+            "size": 17,
+            "parent": "Solution glass card / chrome rim"
+          },
+          {
+            "text": "Claims to confirm before launch: proven results, long-term clients, competitive advantage.",
+            "size": 12,
+            "parent": "Solution glass card / chrome rim"
+          },
+          {
+            "text": "Illustrative design study, not client work.",
+            "size": 13,
+            "parent": "Challenge and solution / two glass cards over imagery"
+          }
+        ]
+      },
+      {
+        "id": "jg20I",
+        "name": "View Our Designs / Instagram feed slot",
+        "texts": [
+          {
+            "text": "View Our Designs",
+            "size": 40,
+            "parent": "Header"
+          },
+          {
+            "text": "Recent work from @citrynmarketing on Instagram. The live feed loads here; the tiles below are placeholders.",
+            "size": 18,
+            "parent": "Header"
+          },
+          {
+            "text": "View Our Designs on Instagram",
+            "size": 14,
+            "parent": "View Our Designs on Instagram • chrome rim button"
+          },
+          {
+            "text": "@citrynmarketing",
+            "size": 15,
+            "parent": "Feed actions"
+          }
+        ]
+      },
+      {
+        "id": "nZODi",
+        "name": "Our Process / pinned heading + vertical steps",
+        "texts": [
+          {
+            "text": "HOW WE WORK",
+            "size": 12,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Our Process",
+            "size": 72,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Four steps from the first meeting to ongoing growth.",
+            "size": 18,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "01",
+            "size": 15,
+            "parent": "Step / Discovery"
+          },
+          {
+            "text": "Discovery",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "An initial meeting will be scheduled to discover your goals and objectives for growing your business, while also discussing possibilities that your business could expect in the near future.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "02",
+            "size": 15,
+            "parent": "Step / Proposal"
+          },
+          {
+            "text": "Proposal",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will present you with a customized strategic road map outlining all routes to ensure that together we achieve success. We will clearly quantify specific details for strategy, implementation, and costs.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "03",
+            "size": 15,
+            "parent": "Step / Onboarding"
+          },
+          {
+            "text": "Onboarding",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will onboard your business across every platform needed to ensure a successful partnership. We will work closely with you to determine what success means for you, develop clarity on your target audience, and identify your competitors.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "04",
+            "size": 15,
+            "parent": "Step / Grow"
+          },
+          {
+            "text": "Grow",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "The long-haul work now begins as we continue to grow your business through digital channels. Our team will establish your marketing goals and develop trust through open communication with all members of your marketing team.",
+            "size": 17,
+            "parent": "Content"
+          }
+        ]
+      },
+      {
+        "id": "Y80TGC",
+        "name": "Approved Forge closing invitation",
+        "texts": [
+          {
+            "text": "What are you\nready to build?",
+            "size": 80,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Bring the idea, the challenge, or the next goal. Let’s talk about where to take it.",
+            "size": 19,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 15,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 15,
+            "parent": "Get a Quote • liquid glass button"
+          }
+        ]
+      },
+      {
+        "id": "U5CTV",
+        "name": "Approved Forge footer",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 56,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Creative expertise.\nPractical technology.\n\n4100 Truxtun Ave, Suite 100\nBakersfield, CA 93309\n(661) 333-9351",
+            "size": 18,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Services",
+            "size": 16,
+            "parent": "Services"
+          },
+          {
+            "text": "Websites",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "App & Software Development",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Branding & Design",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Social & Content",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "SEO & Visibility",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Paid Media & Campaigns",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "ONYX",
+            "size": 16,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Product overview",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "SMS & Newsletters",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Booking & POS",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Talk About ONYX",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Company",
+            "size": 16,
+            "parent": "Company"
+          },
+          {
+            "text": "About Citryn",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Our approach",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "© 2026 Citryn Marketing",
+            "size": 13,
+            "parent": "Approved Forge footer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "bj7kC",
+    "sections": [
+      {
+        "id": "gEqPa",
+        "name": "Centered hero / fan of printed work",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 28,
+            "parent": "Liquid glass navigation"
+          },
+          {
+            "text": "Services",
+            "size": 14,
+            "parent": "Services menu"
+          },
+          {
+            "text": "ONYX",
+            "size": 14,
+            "parent": "ONYX menu"
+          },
+          {
+            "text": "Company",
+            "size": 14,
+            "parent": "Company menu"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Contact menu"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "citryn.com",
+            "size": 12,
+            "parent": "URL pill"
+          },
+          {
+            "text": "citryn.com",
+            "size": 12,
+            "parent": "URL pill"
+          },
+          {
+            "text": "citryn.com",
+            "size": 12,
+            "parent": "URL pill"
+          },
+          {
+            "text": "PROFESSIONAL WEBSITE DESIGNERS",
+            "size": 12,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Website Designer\nin Bakersfield, CA",
+            "size": 88,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Get found online and turn clicks into customers with a well-optimized website.",
+            "size": 20,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Browse What We Build ↓",
+            "size": 15,
+            "parent": "Actions"
+          }
+        ]
+      },
+      {
+        "id": "u40Mp",
+        "name": "What we design / deliverables index",
+        "texts": [
+          {
+            "text": "WHAT WE BUILD",
+            "size": 12,
+            "parent": "Header"
+          },
+          {
+            "text": "Web Design Company\nin Bakersfield, CA",
+            "size": 56,
+            "parent": "Header"
+          },
+          {
+            "text": "01",
+            "size": 13,
+            "parent": "Row / Fully custom websites / selected"
+          },
+          {
+            "text": "Fully custom websites",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Highly tuned, fully custom websites that convert visitors.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "02",
+            "size": 13,
+            "parent": "Row / Building an online campaign"
+          },
+          {
+            "text": "Building an online campaign",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "On-page content optimized to take advantage of on-page SEO.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "03",
+            "size": 13,
+            "parent": "Row / Understanding website analytics"
+          },
+          {
+            "text": "Understanding website analytics",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "A detailed report on all our findings, with full transparency.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "04",
+            "size": 13,
+            "parent": "Row / SEO campaigns"
+          },
+          {
+            "text": "SEO campaigns",
+            "size": 34,
+            "parent": "Text"
+          },
+          {
+            "text": "Compelling on-page content, backlinks, and better site architecture.",
+            "size": 16,
+            "parent": "Text"
+          },
+          {
+            "text": "citryn.com",
+            "size": 12,
+            "parent": "URL pill"
+          },
+          {
+            "text": "01 / Fully custom websites",
+            "size": 14,
+            "parent": "Preview caption"
+          },
+          {
+            "text": "Citryn.com homepage concept, designed by Citryn.",
+            "size": 13,
+            "parent": "Preview caption"
+          }
+        ]
+      },
+      {
+        "id": "Q4bjmS",
+        "name": "Statement band / source sentence",
+        "texts": [
+          {
+            "text": "Every click, every view,",
+            "size": 64,
+            "parent": "Line 1"
+          },
+          {
+            "text": "is a chance to win a new customer.",
+            "size": 64,
+            "parent": "Line 2"
+          }
+        ]
+      },
+      {
+        "id": "d15VEH",
+        "name": "Get better website conversions / browser split",
+        "texts": [
+          {
+            "text": "citryn.com",
+            "size": 12,
+            "parent": "URL pill"
+          },
+          {
+            "text": "Citryn.com homepage concept, designed by Citryn.",
+            "size": 13,
+            "parent": "Image column"
+          },
+          {
+            "text": "FULLY CUSTOM WEBSITES",
+            "size": 12,
+            "parent": "Text column"
+          },
+          {
+            "text": "Get Better Website\nConversions",
+            "size": 64,
+            "parent": "Text column"
+          },
+          {
+            "text": "Here at Citryn, every detail matters.",
+            "size": 28,
+            "parent": "Text column"
+          },
+          {
+            "text": "You need a custom website that’s designed to attract customers who need what you are offering. We build highly tuned, fully custom websites that convert visitors so your business can reach its full potential. Our web development team works with you to create the same quality of experience that we apply to all of our projects.",
+            "size": 19,
+            "parent": "Text column"
+          },
+          {
+            "text": "A competent website designer must be both technically adept and artistically gifted in graphic design. They plan a website’s structure, appearance, and usability, and must be able to envision how a website will look and how it will operate.",
+            "size": 17,
+            "parent": "Text column"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          }
+        ]
+      },
+      {
+        "id": "pYtOa",
+        "name": "Online campaign and analytics / two glass cards over aurora",
+        "texts": [
+          {
+            "text": "WEB DESIGN COMPANY IN BAKERSFIELD, CA",
+            "size": 12,
+            "parent": "Online campaign glass card / chrome rim"
+          },
+          {
+            "text": "Building an\nOnline Campaign",
+            "size": 52,
+            "parent": "Online campaign glass card / chrome rim"
+          },
+          {
+            "text": "Citryn can not only design fully custom websites that convert visitors for your business but also optimizes the on-page content to take full advantage of on-page SEO, increasing your website’s chances of showing up in the search results. Citryn optimizes for on-site factors on a regular basis to improve your rankings, traffic, and conversions.",
+            "size": 17,
+            "parent": "Online campaign glass card / chrome rim"
+          },
+          {
+            "text": "WEBSITE ANALYTICS",
+            "size": 12,
+            "parent": "Analytics glass card / chrome rim"
+          },
+          {
+            "text": "Understanding\nWebsite Analytics",
+            "size": 52,
+            "parent": "Analytics glass card / chrome rim"
+          },
+          {
+            "text": "Web analytics are a powerful resource for any business with a website or online presence. By monitoring the way that potential customers interact with your website, you can tailor their experiences to increase your sales, clicks, and conversions. With Citryn, we provide a detailed report on all our findings with full transparency.",
+            "size": 17,
+            "parent": "Analytics glass card / chrome rim"
+          },
+          {
+            "text": "It’s essential to understand:",
+            "size": 14,
+            "parent": "Analytics glass card / chrome rim"
+          },
+          {
+            "text": "Who is visiting",
+            "size": 13,
+            "parent": "Chip / Who is visiting"
+          },
+          {
+            "text": "How they use it",
+            "size": 13,
+            "parent": "Chip / How they use it"
+          },
+          {
+            "text": "What they look for",
+            "size": 13,
+            "parent": "Chip / What they look for"
+          },
+          {
+            "text": "Glass cards over the live aurora field.",
+            "size": 13,
+            "parent": "Online campaign and analytics / two glass cards over aurora"
+          }
+        ]
+      },
+      {
+        "id": "AP4WH",
+        "name": "SEO campaigns / typographic composition",
+        "texts": [
+          {
+            "text": "SEO Campaigns.",
+            "size": 40,
+            "parent": "Header"
+          },
+          {
+            "text": "Search engine optimization is a key component of our digital marketing strategy. Aimed at search engines such as Google, Bing, and Yahoo, an effective SEO campaign can:",
+            "size": 18,
+            "parent": "Header"
+          },
+          {
+            "text": "Create content",
+            "size": 84,
+            "parent": "Line 1"
+          },
+          {
+            "text": "\\",
+            "size": 84,
+            "parent": "Line 1"
+          },
+          {
+            "text": "Attract backlinks",
+            "size": 84,
+            "parent": "Line 1"
+          },
+          {
+            "text": "\\",
+            "size": 84,
+            "parent": "Line 1"
+          },
+          {
+            "text": "Improve architecture",
+            "size": 84,
+            "parent": "Line 2"
+          },
+          {
+            "text": "\\",
+            "size": 84,
+            "parent": "Line 2"
+          },
+          {
+            "text": "Code",
+            "size": 84,
+            "parent": "Line 2"
+          },
+          {
+            "text": "\\",
+            "size": 84,
+            "parent": "Line 2"
+          },
+          {
+            "text": "Grow organic traffic",
+            "size": 84,
+            "parent": "Line 3"
+          }
+        ]
+      },
+      {
+        "id": "xvZan",
+        "name": "Our Process / pinned heading + vertical steps",
+        "texts": [
+          {
+            "text": "HOW WE WORK",
+            "size": 12,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Our Process",
+            "size": 72,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Four steps from the first meeting to ongoing growth.",
+            "size": 18,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "01",
+            "size": 15,
+            "parent": "Step / Discovery"
+          },
+          {
+            "text": "Discovery",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "An initial meeting will be scheduled to discover your goals and objectives for growing your business, while also discussing possibilities that your business could expect in the near future.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "02",
+            "size": 15,
+            "parent": "Step / Proposal"
+          },
+          {
+            "text": "Proposal",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will present you with a customized strategic road map outlining all routes to ensure that together we achieve success. We will clearly quantify specific details for strategy, implementation, and costs.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "03",
+            "size": 15,
+            "parent": "Step / Onboarding"
+          },
+          {
+            "text": "Onboarding",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will onboard your business across every platform needed to ensure a successful partnership. We will work closely with you to determine what success means for you, develop clarity on your target audience, and identify your competitors.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "04",
+            "size": 15,
+            "parent": "Step / Grow"
+          },
+          {
+            "text": "Grow",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "The long-haul work now begins as we continue to grow your business through digital channels. Our team will establish your marketing goals and develop trust through open communication with all members of your marketing team.",
+            "size": 17,
+            "parent": "Content"
+          }
+        ]
+      },
+      {
+        "id": "F0nUbz",
+        "name": "Approved Forge closing invitation",
+        "texts": [
+          {
+            "text": "What are you\nready to build?",
+            "size": 80,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Bring the idea, the challenge, or the next goal. Let’s talk about where to take it.",
+            "size": 19,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 15,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 15,
+            "parent": "Get a Quote • liquid glass button"
+          }
+        ]
+      },
+      {
+        "id": "y4FwW",
+        "name": "Approved Forge footer",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 56,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Creative expertise.\nPractical technology.\n\n4100 Truxtun Ave, Suite 100\nBakersfield, CA 93309\n(661) 333-9351",
+            "size": 18,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Services",
+            "size": 16,
+            "parent": "Services"
+          },
+          {
+            "text": "Websites",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "App & Software Development",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Branding & Design",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Social & Content",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "SEO & Visibility",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Paid Media & Campaigns",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "ONYX",
+            "size": 16,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Product overview",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "SMS & Newsletters",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Booking & POS",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Talk About ONYX",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Company",
+            "size": 16,
+            "parent": "Company"
+          },
+          {
+            "text": "About Citryn",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Our approach",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "© 2026 Citryn Marketing",
+            "size": 13,
+            "parent": "Approved Forge footer"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "m3v82W",
+    "sections": [
+      {
+        "id": "MEoKH",
+        "name": "Centered hero / fan of printed work",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 28,
+            "parent": "Liquid glass navigation"
+          },
+          {
+            "text": "Services",
+            "size": 14,
+            "parent": "Services menu"
+          },
+          {
+            "text": "ONYX",
+            "size": 14,
+            "parent": "ONYX menu"
+          },
+          {
+            "text": "Company",
+            "size": 14,
+            "parent": "Company menu"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Contact menu"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "SEARCH RESULTS",
+            "size": 13,
+            "parent": "Card head"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "your service in Bakersfield",
+            "size": 14,
+            "parent": "Search field"
+          },
+          {
+            "text": "yourbusiness.com",
+            "size": 12,
+            "parent": "Result"
+          },
+          {
+            "text": "Your Business  |  Service in Bakersfield, CA",
+            "size": 18,
+            "parent": "Result"
+          },
+          {
+            "text": "A clear page title and description help the right people find you.",
+            "size": 14,
+            "parent": "Result"
+          },
+          {
+            "text": "LOCAL LISTING",
+            "size": 13,
+            "parent": "Card head"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "Your Business",
+            "size": 26,
+            "parent": "Fan / sample local listing"
+          },
+          {
+            "text": "Open  ·  Bakersfield, CA",
+            "size": 14,
+            "parent": "Fan / sample local listing"
+          },
+          {
+            "text": "Website",
+            "size": 13,
+            "parent": "Chip / Website"
+          },
+          {
+            "text": "Directions",
+            "size": 13,
+            "parent": "Chip / Directions"
+          },
+          {
+            "text": "Call",
+            "size": 13,
+            "parent": "Chip / Call"
+          },
+          {
+            "text": "SITE REVIEW",
+            "size": 13,
+            "parent": "Card head"
+          },
+          {
+            "text": "SAMPLE",
+            "size": 12,
+            "parent": "Sample tag"
+          },
+          {
+            "text": "Website speed",
+            "size": 15,
+            "parent": "Check / Website speed"
+          },
+          {
+            "text": "Interface",
+            "size": 15,
+            "parent": "Check / Interface"
+          },
+          {
+            "text": "Backend structure",
+            "size": 15,
+            "parent": "Check / Backend structure"
+          },
+          {
+            "text": "Off-site presence",
+            "size": 15,
+            "parent": "Check / Off-site presence"
+          },
+          {
+            "text": "Reviews",
+            "size": 15,
+            "parent": "Check / Reviews"
+          },
+          {
+            "text": "SEO COMPANY IN BAKERSFIELD, CA",
+            "size": 12,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "SEO Services\nin Bakersfield, CA",
+            "size": 88,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Be easier to discover. Help people find your business\nwhen they’re looking for what you offer.",
+            "size": 20,
+            "parent": "Centered proposition"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "See Our Formula ↓",
+            "size": 15,
+            "parent": "Actions"
+          }
+        ]
+      },
+      {
+        "id": "Y63Z3",
+        "name": "What we design / deliverables index",
+        "texts": [
+          {
+            "text": "OUR FORMULA",
+            "size": 12,
+            "parent": "Header"
+          },
+          {
+            "text": "A unique SEO strategy,\nspecific to your business.",
+            "size": 56,
+            "parent": "Header"
+          },
+          {
+            "text": "Our team will examine your website speed, interface, backend structure, off-site presence, reviews, and more to collectively bring together a unique SEO strategy specific to your business.",
+            "size": 17,
+            "parent": "Header"
+          },
+          {
+            "text": "01",
+            "size": 13,
+            "parent": "Row / Website speed"
+          },
+          {
+            "text": "Website speed",
+            "size": 34,
+            "parent": "Row / Website speed"
+          },
+          {
+            "text": "02",
+            "size": 13,
+            "parent": "Row / Interface"
+          },
+          {
+            "text": "Interface",
+            "size": 34,
+            "parent": "Row / Interface"
+          },
+          {
+            "text": "03",
+            "size": 13,
+            "parent": "Row / Backend structure"
+          },
+          {
+            "text": "Backend structure",
+            "size": 34,
+            "parent": "Row / Backend structure"
+          },
+          {
+            "text": "04",
+            "size": 13,
+            "parent": "Row / On-page content / selected"
+          },
+          {
+            "text": "On-page content",
+            "size": 34,
+            "parent": "Row / On-page content / selected"
+          },
+          {
+            "text": "05",
+            "size": 13,
+            "parent": "Row / Off-site presence"
+          },
+          {
+            "text": "Off-site presence",
+            "size": 34,
+            "parent": "Row / Off-site presence"
+          },
+          {
+            "text": "06",
+            "size": 13,
+            "parent": "Row / Reviews"
+          },
+          {
+            "text": "Reviews",
+            "size": 34,
+            "parent": "Row / Reviews"
+          },
+          {
+            "text": "07",
+            "size": 13,
+            "parent": "Row / And more"
+          },
+          {
+            "text": "And more",
+            "size": 34,
+            "parent": "Row / And more"
+          },
+          {
+            "text": "Page title  ·  citryn.com",
+            "size": 12,
+            "parent": "Title pill"
+          },
+          {
+            "text": "Title tag",
+            "size": 12,
+            "parent": "Pin / Title tag"
+          },
+          {
+            "text": "H1 heading",
+            "size": 12,
+            "parent": "Pin / H1 heading"
+          },
+          {
+            "text": "Description",
+            "size": 12,
+            "parent": "Pin / Description"
+          },
+          {
+            "text": "Internal links",
+            "size": 12,
+            "parent": "Pin / Internal links"
+          },
+          {
+            "text": "04 / On-page content",
+            "size": 14,
+            "parent": "Preview caption"
+          },
+          {
+            "text": "Citryn.com concept with sample annotations.",
+            "size": 13,
+            "parent": "Preview caption"
+          }
+        ]
+      },
+      {
+        "id": "Dkcr0",
+        "name": "Statement band / draft service line",
+        "texts": [
+          {
+            "text": "Make it easier for the",
+            "size": 64,
+            "parent": "Line 1"
+          },
+          {
+            "text": "right people",
+            "size": 64,
+            "parent": "Line 1"
+          },
+          {
+            "text": "to find you.",
+            "size": 64,
+            "parent": "Line 2"
+          }
+        ]
+      },
+      {
+        "id": "vzLfC",
+        "name": "Getting found in local search / map split",
+        "texts": [
+          {
+            "text": "Your Business",
+            "size": 18,
+            "parent": "Listing chip / chrome rim"
+          },
+          {
+            "text": "Bakersfield, CA  ·  Sample listing",
+            "size": 13,
+            "parent": "Listing chip / chrome rim"
+          },
+          {
+            "text": "Decorative map concept with a sample listing.",
+            "size": 13,
+            "parent": "Image column"
+          },
+          {
+            "text": "SEARCH ENGINE OPTIMIZATION",
+            "size": 12,
+            "parent": "Text column"
+          },
+          {
+            "text": "Getting found\nin local search",
+            "size": 64,
+            "parent": "Text column"
+          },
+          {
+            "text": "Our team crawls beneath the layers of your web pages.",
+            "size": 28,
+            "parent": "Text column"
+          },
+          {
+            "text": "Search engine optimization, known as SEO, means changing your website to increase its visibility to people looking for products or services related to your business on Google, Bing, and other search engines. The more visible your pages are in search results, the more likely you are to be recognized and bring in new and repeat customers.",
+            "size": 19,
+            "parent": "Text column"
+          },
+          {
+            "text": "It is the science and art of boosting a site’s search engine page rankings, increasing its visibility, and getting more leads for your company or organization.",
+            "size": 17,
+            "parent": "Text column"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Request a Consultation • chrome rim button"
+          }
+        ]
+      },
+      {
+        "id": "U4Pwf",
+        "name": "Make the foundations work harder / glass card over aurora",
+        "texts": [
+          {
+            "text": "WEBSITE SEO DEVELOPMENT",
+            "size": 12,
+            "parent": "Foundations glass card / chrome rim"
+          },
+          {
+            "text": "Make the foundations\nwork harder.",
+            "size": 52,
+            "parent": "Foundations glass card / chrome rim"
+          },
+          {
+            "text": "Explore technical structure, website performance, content priorities, and ongoing optimization. We’ll identify the issues and opportunities that matter to your site.",
+            "size": 17,
+            "parent": "Foundations glass card / chrome rim"
+          },
+          {
+            "text": "Citryn optimizes on-site factors on a regular basis to improve your:",
+            "size": 14,
+            "parent": "Foundations glass card / chrome rim"
+          },
+          {
+            "text": "Rankings",
+            "size": 14,
+            "parent": "Chip / Rankings"
+          },
+          {
+            "text": "Traffic",
+            "size": 14,
+            "parent": "Chip / Traffic"
+          },
+          {
+            "text": "Conversions",
+            "size": 14,
+            "parent": "Chip / Conversions"
+          },
+          {
+            "text": "Glass card over the live aurora field.",
+            "size": 13,
+            "parent": "Make the foundations work harder / glass card over aurora"
+          }
+        ]
+      },
+      {
+        "id": "xcTyP",
+        "name": "SEO questions / disclosure list",
+        "texts": [
+          {
+            "text": "Questions about SEO.",
+            "size": 40,
+            "parent": "Header"
+          },
+          {
+            "text": "Answers to what people ask before starting an SEO engagement.",
+            "size": 18,
+            "parent": "Header"
+          },
+          {
+            "text": "Can you help with an existing website?",
+            "size": 26,
+            "parent": "Question row"
+          },
+          {
+            "text": "Yes. Share the site and the searches or audiences that matter to your business.",
+            "size": 18,
+            "parent": "Question / Can you help with an existing website?"
+          },
+          {
+            "text": "How will we understand progress?",
+            "size": 26,
+            "parent": "Question row"
+          },
+          {
+            "text": "We’ll agree on useful measures and review them in the context of your goals and the work performed.",
+            "size": 18,
+            "parent": "Question / How will we understand progress?"
+          },
+          {
+            "text": "Can you guarantee a first-page ranking?",
+            "size": 26,
+            "parent": "Question row"
+          },
+          {
+            "text": "No one can honestly guarantee a ranking. We focus on the speed, structure, content, and presence that make your site easier to discover, and we report on what changes.",
+            "size": 18,
+            "parent": "Question / Can you guarantee a first-page ranking?"
+          }
+        ]
+      },
+      {
+        "id": "gEj5y",
+        "name": "Our Process / pinned heading + vertical steps",
+        "texts": [
+          {
+            "text": "HOW WE WORK",
+            "size": 12,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Our Process",
+            "size": 72,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "Four steps from the first meeting to ongoing growth.",
+            "size": 18,
+            "parent": "Pinned heading (sticky on desktop)"
+          },
+          {
+            "text": "01",
+            "size": 15,
+            "parent": "Step / Discovery"
+          },
+          {
+            "text": "Discovery",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "An initial meeting will be scheduled to discover your goals and objectives for growing your business, while also discussing possibilities that your business could expect in the near future.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "02",
+            "size": 15,
+            "parent": "Step / Proposal"
+          },
+          {
+            "text": "Proposal",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will present you with a customized strategic road map outlining all routes to ensure that together we achieve success. We will clearly quantify specific details for strategy, implementation, and costs.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "03",
+            "size": 15,
+            "parent": "Step / Onboarding"
+          },
+          {
+            "text": "Onboarding",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "Our team will onboard your business across every platform needed to ensure a successful partnership. We will work closely with you to determine what success means for you, develop clarity on your target audience, and identify your competitors.",
+            "size": 17,
+            "parent": "Content"
+          },
+          {
+            "text": "04",
+            "size": 15,
+            "parent": "Step / Grow"
+          },
+          {
+            "text": "Grow",
+            "size": 36,
+            "parent": "Content"
+          },
+          {
+            "text": "The long-haul work now begins as we continue to grow your business through digital channels. Our team will establish your marketing goals and develop trust through open communication with all members of your marketing team.",
+            "size": 17,
+            "parent": "Content"
+          }
+        ]
+      },
+      {
+        "id": "o6x8y",
+        "name": "Approved Forge closing invitation",
+        "texts": [
+          {
+            "text": "What are you\nready to build?",
+            "size": 80,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Bring the idea, the challenge, or the next goal. Let’s talk about where to take it.",
+            "size": 19,
+            "parent": "Graphite closing card"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 15,
+            "parent": "Request a Consultation • chrome rim button"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 15,
+            "parent": "Get a Quote • liquid glass button"
+          }
+        ]
+      },
+      {
+        "id": "M1ZXN",
+        "name": "Approved Forge footer",
+        "texts": [
+          {
+            "text": "citryn",
+            "size": 56,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Creative expertise.\nPractical technology.\n\n4100 Truxtun Ave, Suite 100\nBakersfield, CA 93309\n(661) 333-9351",
+            "size": 18,
+            "parent": "Footer brand"
+          },
+          {
+            "text": "Services",
+            "size": 16,
+            "parent": "Services"
+          },
+          {
+            "text": "Websites",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "App & Software Development",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Branding & Design",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Social & Content",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "SEO & Visibility",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "Paid Media & Campaigns",
+            "size": 14,
+            "parent": "Services"
+          },
+          {
+            "text": "ONYX",
+            "size": 16,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Product overview",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "SMS & Newsletters",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Booking & POS",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Talk About ONYX",
+            "size": 14,
+            "parent": "ONYX"
+          },
+          {
+            "text": "Company",
+            "size": 16,
+            "parent": "Company"
+          },
+          {
+            "text": "About Citryn",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Our approach",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Request a Consultation",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Get a Quote",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "Contact",
+            "size": 14,
+            "parent": "Company"
+          },
+          {
+            "text": "© 2026 Citryn Marketing",
+            "size": 13,
+            "parent": "Approved Forge footer"
+          }
+        ]
+      }
+    ]
+  }
+]

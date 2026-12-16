@@ -1,0 +1,18 @@
+{
+  "swipeServices": {
+    "before": 0,
+    "after": 336
+  },
+  "swipeTabs": {
+    "before": 0,
+    "after": 213
+  },
+  "pos": "true",
+  "draggedTabs": {
+    "scroll": 200,
+    "selection": "Overview"
+  },
+  "clickSelection": "Booking",
+  "keyboardSelection": "Overview",
+  "errors": []
+}

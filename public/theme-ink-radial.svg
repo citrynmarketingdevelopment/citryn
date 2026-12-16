@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000">
+  <defs>
+    <filter id="ink" x="-25%" y="-25%" width="150%" height="150%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".009 .013" numOctaves="2" seed="14" result="flow"/>
+      <feDisplacementMap in="SourceGraphic" in2="flow" scale="90" xChannelSelector="R" yChannelSelector="G" result="broad"/>
+      <feTurbulence type="turbulence" baseFrequency=".023 .017" numOctaves="2" seed="5" result="grain"/>
+      <feDisplacementMap in="broad" in2="grain" scale="26" xChannelSelector="R" yChannelSelector="G"/>
+      <feGaussianBlur stdDeviation=".4"/>
+    </filter>
+  </defs>
+  <circle cx="500" cy="500" r="400" fill="white" filter="url(#ink)"/>
+</svg>

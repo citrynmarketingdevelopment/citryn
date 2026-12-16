@@ -1,0 +1,19 @@
+# Dependencies and build output
+/node_modules
+/.next/
+/out/
+/build/
+/.npm-cache/
+
+# Local configuration
+.env*
+!.env.example
+
+# Tooling
+/.codex/
+*.tsbuildinfo
+.vercel
+npm-debug.log*
+/lighthouse-report*.json
+/test-results/
+/playwright-report/

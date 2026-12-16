@@ -1,0 +1,124 @@
+{
+  "layout": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "heroHeight": 1114,
+      "headline": "29.76px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": true
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "heroHeight": 1024,
+      "headline": "36.27px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": true
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "heroHeight": 831,
+      "headline": "51.456px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "heroHeight": 814,
+      "headline": "54.272px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "heroHeight": 800,
+      "headline": "76.32px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "heroHeight": 1114,
+      "headline": "29.76px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": true
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "heroHeight": 1024,
+      "headline": "36.27px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": true
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "heroHeight": 831,
+      "headline": "51.456px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "heroHeight": 814,
+      "headline": "54.272px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "heroHeight": 800,
+      "headline": "76.32px",
+      "phraseOverflow": false,
+      "pageOverflow": false,
+      "servicesDirection": "row",
+      "tabsScroll": false
+    }
+  ],
+  "radial": [
+    {
+      "theme": "dark",
+      "origin": "1102.5625px 60px",
+      "expected": "1102.5625px 60px"
+    },
+    {
+      "theme": "light",
+      "origin": "1102.5625px 59.126502990722656px",
+      "expected": "1102.5625px 60px"
+    }
+  ],
+  "reduced": {
+    "active": null,
+    "mask": ""
+  },
+  "errors": [],
+  "mobileArrow": 336,
+  "serviceDialog": 1,
+  "reducedTransparency": "none"
+}

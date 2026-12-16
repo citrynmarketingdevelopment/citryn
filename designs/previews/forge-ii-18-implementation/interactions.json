@@ -1,0 +1,22 @@
+{
+  "wrapped": "true",
+  "home": "true",
+  "end": "true",
+  "booking": "Sample selection: Fri 20, 3:00 PM. No appointment booked.",
+  "sms": 1,
+  "newsletter": "true",
+  "heroBefore": [
+    "1",
+    "0",
+    "0",
+    "0"
+  ],
+  "heroAfter": [
+    "0",
+    "1",
+    "0",
+    "0"
+  ],
+  "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 3.92px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 17.92px)",
+  "errors": []
+}

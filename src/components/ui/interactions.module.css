@@ -1,0 +1,38 @@
+/* Shared Forge interaction contract. Geometry belongs to the consuming layout. */
+.tiltTarget { display:block; min-width:0; border-radius:var(--radius,32px); }
+.tiltSurface { position:relative; height:100%; border-radius:inherit; pointer-events:none; transition:scale var(--motion-press) var(--motion-ease); }
+.tiltTarget[data-press="true"]:active>.tiltSurface { scale:.98; }
+.lightClip { position:absolute; inset:2px; z-index:3; overflow:hidden; border-radius:inherit; pointer-events:none; }
+.light { position:absolute; top:0; left:0; display:block; width:260px; height:260px; background:radial-gradient(circle,var(--cursor-light),transparent 70%); }
+.press { transition:transform var(--motion-hover) var(--motion-ease),background-color var(--motion-hover) var(--motion-ease); }
+.press:not(:disabled):active { transform:scale(.98); transition-duration:var(--motion-press); }
+.gold { background:var(--brand-gold); color:#17150d; }
+.textLink { display:inline-block; position:relative; padding-block:12px; }
+.textLink::after { content:""; position:absolute; left:0; right:0; bottom:8px; height:1px; background:currentColor; transform:scaleX(0); transform-origin:left; transition:transform var(--motion-hover) var(--motion-ease); }
+.textLink:focus-visible::after { transform:scaleX(1); }
+.highlight { isolation:isolate; position:relative; }
+.highlight::after { content:""; position:absolute; inset:2px; border-radius:inherit; pointer-events:none; z-index:1; background:linear-gradient(135deg,var(--surface-highlight),transparent 65%); opacity:0; transition:opacity var(--motion-hover) var(--motion-ease); }
+.highlight:focus-within::after { opacity:1; }
+.selection { position:absolute; inset:0; z-index:-1; border-radius:inherit; background:var(--selection-surface,#fcfcfb); box-shadow:inset 0 0 0 1px var(--line); pointer-events:none; }
+:global([data-theme="dark"]) .selection { --selection-surface:#141416; }
+.preview { animation:preview-in var(--motion-change) var(--motion-ease); }
+:global([data-theme-transition]) .preview { animation:none; }
+.iconTile { flex:none; }
+:where(a,button,[data-icon-trigger]):focus-visible .iconTile { border-color:var(--icon-edge); }
+:where(a,button,[data-icon-trigger]):focus-visible .iconTile svg { animation:icon-gesture var(--motion-entrance) var(--motion-ease); }
+@keyframes icon-gesture { 0%,100% { transform:none; } 50% { transform:translate(var(--gesture-x),var(--gesture-y)) rotate(var(--gesture-angle)) scale(var(--gesture-scale)); } }
+@keyframes preview-in { from { opacity:.6; transform:translateY(4px); } to { opacity:1; transform:none; } }
+@media(hover:hover) and (pointer:fine) {
+  :where(a,button,[data-icon-trigger]):hover .iconTile { border-color:var(--icon-edge); }
+  :where(a,button,[data-icon-trigger]):hover .iconTile svg { animation:icon-gesture var(--motion-entrance) var(--motion-ease); }
+  .highlight:hover::after { opacity:1; }
+  .textLink:hover { color:var(--accent); }
+  .textLink:hover::after { transform:scaleX(1); }
+  .press:not(:disabled):hover { transform:translateY(-1px); }
+  .press:not(:disabled):active { transform:scale(.98); }
+}
+:global([data-paused="true"]) .tiltSurface,:global([data-theme-transition]) .tiltSurface,
+:global([data-paused="true"]) .press { transform:none!important; scale:1!important; }
+:global([data-paused="true"]) .lightClip,:global([data-theme-transition]) .lightClip { display:none; }
+@media(prefers-reduced-motion:reduce) { .tiltSurface,.press { transform:none!important; scale:1!important; } .lightClip { display:none; } }
+@media(prefers-reduced-transparency:reduce) { .lightClip,.highlight::after { display:none; } }

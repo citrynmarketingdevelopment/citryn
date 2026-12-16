@@ -1,0 +1,161 @@
+{
+  "checks": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": false,
+      "workHeight": 1096,
+      "ctaHeight": 666,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": false,
+      "workHeight": 1011,
+      "ctaHeight": 592,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": false,
+      "workHeight": 1077,
+      "ctaHeight": 656,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": false,
+      "workHeight": 789,
+      "ctaHeight": 656,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": false,
+      "workHeight": 1096,
+      "ctaHeight": 666,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": false,
+      "workHeight": 1011,
+      "ctaHeight": 592,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": false,
+      "workHeight": 1077,
+      "ctaHeight": 656,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": false,
+      "workHeight": 789,
+      "ctaHeight": 656,
+      "ctaButtons": [
+        {
+          "text": "Request a Consultation",
+          "href": "https://citryn.com/contact-us/?intent=consultation",
+          "fits": true
+        },
+        {
+          "text": "Get a Quote",
+          "href": "https://citryn.com/contact-us/?intent=quote",
+          "fits": true
+        }
+      ]
+    }
+  ],
+  "anchor": {
+    "hash": "#work",
+    "top": 110.015625
+  },
+  "errors": []
+}

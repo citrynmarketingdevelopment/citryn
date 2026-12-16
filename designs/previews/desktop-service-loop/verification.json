@@ -1,0 +1,258 @@
+{
+  "offscreenStart": 2544,
+  "offscreenEnd": 2544,
+  "autoplay": {
+    "from": 2564,
+    "to": 2602
+  },
+  "grab": {
+    "from": 2796,
+    "to": 2796,
+    "resumeVisible": true,
+    "dialogOpened": 0
+  },
+  "dialog": "App & Software Development",
+  "wrap": {
+    "from": 5082,
+    "to": 2554
+  },
+  "keyboard": {
+    "from": 5085,
+    "to": 4661,
+    "accessibleButtons": 6
+  },
+  "backwardWrap": 5038,
+  "cloneClick": "Websites",
+  "hiddenFocus": false,
+  "layouts": [
+    {
+      "theme": "dark",
+      "width": 1440,
+      "overflow": 0,
+      "title": "79.92px",
+      "copy": "22px",
+      "phraseWidths": [
+        636.203125,
+        562.953125,
+        701.65625,
+        716.828125
+      ],
+      "phraseSpace": 780,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "overflow": 0,
+      "title": "71.04px",
+      "copy": "22px",
+      "phraseWidths": [
+        565.515625,
+        500.40625,
+        623.703125,
+        637.1875
+      ],
+      "phraseSpace": 692,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "overflow": 0,
+      "title": "56.832px",
+      "copy": "22px",
+      "phraseWidths": [
+        452.390625,
+        400.3125,
+        498.9375,
+        509.71875
+      ],
+      "phraseSpace": 554,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "overflow": 0,
+      "title": "53.76px",
+      "copy": "22px",
+      "phraseWidths": [
+        427.953125,
+        378.6875,
+        471.984375,
+        482.1875
+      ],
+      "phraseSpace": 699,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "overflow": 0,
+      "title": "37.44px",
+      "copy": "18px",
+      "phraseWidths": [
+        297.953125,
+        263.65625,
+        328.609375,
+        335.71875
+      ],
+      "phraseSpace": 350,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "overflow": 0,
+      "title": "30.72px",
+      "copy": "18px",
+      "phraseWidths": [
+        244.546875,
+        216.390625,
+        269.71875,
+        275.546875
+      ],
+      "phraseSpace": 280,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "overflow": 0,
+      "title": "79.92px",
+      "copy": "22px",
+      "phraseWidths": [
+        636.203125,
+        562.953125,
+        701.65625,
+        716.828125
+      ],
+      "phraseSpace": 780,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "overflow": 0,
+      "title": "71.04px",
+      "copy": "22px",
+      "phraseWidths": [
+        565.515625,
+        500.40625,
+        623.703125,
+        637.1875
+      ],
+      "phraseSpace": 692,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "overflow": 0,
+      "title": "56.832px",
+      "copy": "22px",
+      "phraseWidths": [
+        452.390625,
+        400.3125,
+        498.9375,
+        509.71875
+      ],
+      "phraseSpace": 554,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "overflow": 0,
+      "title": "53.76px",
+      "copy": "22px",
+      "phraseWidths": [
+        427.953125,
+        378.6875,
+        471.984375,
+        482.1875
+      ],
+      "phraseSpace": 699,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "overflow": 0,
+      "title": "37.44px",
+      "copy": "18px",
+      "phraseWidths": [
+        297.953125,
+        263.65625,
+        328.609375,
+        335.71875
+      ],
+      "phraseSpace": 350,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "overflow": 0,
+      "title": "30.72px",
+      "copy": "18px",
+      "phraseWidths": [
+        244.546875,
+        216.390625,
+        269.71875,
+        275.546875
+      ],
+      "phraseSpace": 280,
+      "blur": "1",
+      "loop": "false",
+      "cards": 6
+    }
+  ],
+  "reducedMotion": {
+    "from": 1208,
+    "to": 1208,
+    "motionControl": 0
+  },
+  "ultrawide": {
+    "cards": 24,
+    "scroll": 2580,
+    "max": 7640,
+    "overflow": 0
+  },
+  "dragFromButton": {
+    "openDialogs": 0,
+    "scroll": 2771
+  },
+  "mobile": {
+    "before": 0,
+    "after": 0,
+    "cards": 6,
+    "motionControl": 0,
+    "afterSwipe": 336,
+    "dialog": "App & Software Development"
+  },
+  "reducedTransparency": "none",
+  "errors": []
+}

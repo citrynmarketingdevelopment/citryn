@@ -1,0 +1,247 @@
+{
+  "layouts": [
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 1000,
+      "overflow": 0,
+      "heroHeight": 904,
+      "headingTop": 928,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "heroHeight": 848,
+      "headingTop": 872,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 800,
+      "overflow": 0,
+      "heroHeight": 724,
+      "headingTop": 748,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 1280,
+      "height": 720,
+      "overflow": 0,
+      "heroHeight": 652,
+      "headingTop": 676,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "heroHeight": 692,
+      "headingTop": 716,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "heroHeight": 863.3125,
+      "headingTop": 887.3125,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "heroHeight": 1063.5625,
+      "headingTop": 1087.5625,
+      "cardCount": 2
+    },
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 740,
+      "overflow": 0,
+      "heroHeight": 1154.140625,
+      "headingTop": 1178.140625,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 1000,
+      "overflow": 0,
+      "heroHeight": 904,
+      "headingTop": 928,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 900,
+      "overflow": 0,
+      "heroHeight": 848,
+      "headingTop": 872,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 800,
+      "overflow": 0,
+      "heroHeight": 724,
+      "headingTop": 748,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 1280,
+      "height": 720,
+      "overflow": 0,
+      "heroHeight": 652,
+      "headingTop": 676,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "height": 768,
+      "overflow": 0,
+      "heroHeight": 692,
+      "headingTop": 716,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 1024,
+      "overflow": 0,
+      "heroHeight": 863.3125,
+      "headingTop": 887.3125,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 844,
+      "overflow": 0,
+      "heroHeight": 1063.5625,
+      "headingTop": 1087.5625,
+      "cardCount": 2
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 740,
+      "overflow": 0,
+      "heroHeight": 1154.140625,
+      "headingTop": 1178.140625,
+      "cardCount": 2
+    }
+  ],
+  "interactions": {
+    "keyboard": 424,
+    "drag": 424,
+    "noDialogAfterDrag": true,
+    "dialog": true,
+    "section": {
+      "headingCount": 1,
+      "oldServicesHeading": false,
+      "arrowButtons": 0,
+      "paragraphs": [
+        "A stronger identity. A website that makes sense. A campaign with a clear purpose. We help connect the pieces so your business can show up with intention.",
+        "Run your everyday marketing with ONYX, the affordable software we’re building for doing it yourself. Bring in Citryn when you need a team for custom marketing, creative, or technology."
+      ],
+      "introBelongsToServices": true
+    },
+    "cardHover": [
+      {
+        "pre": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "post": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "transform": "none",
+        "filter": "blur(12px) saturate(1.5)",
+        "rimTransform": "none",
+        "rimAnimation": "none"
+      },
+      {
+        "pre": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "post": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "transform": "none",
+        "filter": "blur(12px) saturate(1.5)",
+        "rimTransform": "none",
+        "rimAnimation": "none"
+      },
+      {
+        "pre": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "post": {
+          "x": 944,
+          "y": 484,
+          "width": 432,
+          "height": 248
+        },
+        "transform": "none",
+        "filter": "blur(12px) saturate(1.5)",
+        "rimTransform": "none",
+        "rimAnimation": "none"
+      }
+    ],
+    "themeReveal": {
+      "theme": "light",
+      "transition": true,
+      "origin": "1102.5625px 59px",
+      "buttonCenter": "1102.5625px 59px"
+    },
+    "themeTransitionCleaned": true,
+    "mobileServices": {
+      "scroll": 336,
+      "width": 390,
+      "overflow": true
+    },
+    "mobileOnyx": {
+      "scroll": 213,
+      "width": 362,
+      "overflow": true
+    },
+    "onyxPosSelected": "true",
+    "mobileMenuCloses": true,
+    "reducedTransparency": {
+      "requested": true,
+      "surface": "none",
+      "headerEdge": "none",
+      "cardEdge": "none",
+      "menu": "none"
+    }
+  },
+  "errors": []
+}

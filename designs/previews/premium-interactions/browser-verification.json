@@ -1,0 +1,598 @@
+{
+  "date": "2026-11-12",
+  "url": "http://127.0.0.1:3100",
+  "note": "Chronological checks include initial 320px clipping and the verified fix. finalLayouts records the final build. The first press sample preceded pointerdown; activePress records the timed press sample.",
+  "checks": [
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 1425,
+      "theme": "dark",
+      "width": 1440
+    },
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 1425,
+      "theme": "light",
+      "width": 1440
+    },
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 753,
+      "theme": "dark",
+      "width": 768
+    },
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 753,
+      "theme": "light",
+      "width": 768
+    },
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 375,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "headingOverflow": false,
+      "heroCards": 2,
+      "pageWidth": 375,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "headingOverflow": true,
+      "heroCards": 2,
+      "pageWidth": 305,
+      "theme": "dark",
+      "width": 320
+    },
+    {
+      "headingOverflow": true,
+      "heroCards": 2,
+      "pageWidth": 305,
+      "theme": "light",
+      "width": 320
+    },
+    {
+      "sampleState": {
+        "smsSaved": "false",
+        "bookingSaved": "Sample selection: Tue 17, 3:00 PM. No appointment booked.",
+        "emailSaved": "true"
+      }
+    },
+    {
+      "indicatorError": 0.40000152587890625,
+      "scrollLeft": 294.3999938964844,
+      "selectedInView": true,
+      "tab": "showcase-tab-pos"
+    },
+    {
+      "tabMatrix": [
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 1440
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 530,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 530,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 768
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 858.9500122070312,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 665,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 757.1000366210938,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 666.2000122070312,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 744.6000366210938,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 858.9500122070312,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 665,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 757.1000366210938,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 666.2000122070312,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 744.6000366210938,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 390
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 947.4000244140624,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 722.2999877929688,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 821.2000122070312,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 724.7000122070312,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 797,
+          "theme": "dark",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "Overview",
+          "stageHeight": 947.4000244140624,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "SMS",
+          "stageHeight": 722.2999877929688,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "Newsletters",
+          "stageHeight": 821.2000122070312,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "Booking",
+          "stageHeight": 724.7000122070312,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 320
+        },
+        {
+          "overflow": false,
+          "selected": "POS",
+          "stageHeight": 797,
+          "theme": "light",
+          "visiblePanels": 1,
+          "width": 320
+        }
+      ]
+    },
+    {
+      "finalNarrow": {
+        "font": "28.8px",
+        "pageWidth": 305,
+        "phrases": [
+          {
+            "text": "distinctive brands.",
+            "width": 229
+          },
+          {
+            "text": "better websites.",
+            "width": 203
+          },
+          {
+            "text": "focused campaigns.",
+            "width": 253
+          },
+          {
+            "text": "connected software.",
+            "width": 258
+          }
+        ],
+        "titleWidth": 265,
+        "width": 320
+      }
+    },
+    {
+      "hoverPause": {
+        "start": 3852.800048828125,
+        "end": 3852.800048828125,
+        "label": "Pause motion"
+      }
+    },
+    {
+      "hoverResume": {
+        "start": 3878.39990234375,
+        "end": 4195.2001953125,
+        "resumed": true
+      }
+    },
+    {
+      "dragCheck": {
+        "dialogOpen": false,
+        "dragging": null,
+        "label": "Resume motion",
+        "left": 4500.7998046875
+      },
+      "dragStart": 4200.7998046875
+    },
+    {
+      "manualPauseStable": true
+    },
+    {
+      "cloneClose": {
+        "focus": "service-track",
+        "open": false
+      }
+    },
+    {
+      "pressState": {
+        "active": false,
+        "transform": "none"
+      },
+      "focusReturn": {
+        "dialogOpen": false,
+        "focus": "Explore Paid Media"
+      }
+    },
+    {
+      "activePress": {
+        "active": true,
+        "transform": "matrix(0.980044, 0, 0, 0.980044, 0, -0.00210499)"
+      }
+    },
+    {
+      "heroRest": {
+        "bottom": 460,
+        "height": 248,
+        "left": 934.2125244140624,
+        "right": 1360.7875366210938,
+        "top": 212,
+        "width": 426.5750122070313,
+        "x": 934.2125244140624,
+        "y": 212
+      },
+      "heroHover": {
+        "bounds": {
+          "bottom": 460,
+          "height": 248,
+          "left": 934.2125244140624,
+          "right": 1360.7875366210938,
+          "top": 212,
+          "width": 426.5750122070313,
+          "x": 934.2125244140624,
+          "y": 212
+        },
+        "light": "1",
+        "pointerActive": "true",
+        "rimAnimation": "none",
+        "transform": "matrix3d(0.999776, 0.00042909, -0.0211675, 2.11675e-05, 0, 0.999795, 0.020267, -2.0267e-05, 0.0211719, -0.0202624, 0.999571, -0.00099957, 0, 0, 0, 1)"
+      }
+    },
+    {
+      "resizeReset": {
+        "light": "0",
+        "pointerActive": null,
+        "transform": "matrix3d(1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 1, -0.001, 0, 0, 0, 1)"
+      }
+    },
+    {
+      "faqState": [
+        {
+          "open": true,
+          "question": "Where should we start?"
+        },
+        {
+          "open": false,
+          "question": "Can we work with Citryn on one project?"
+        },
+        {
+          "open": true,
+          "question": "Can I use ONYX myself?"
+        },
+        {
+          "open": false,
+          "question": "What if I need a marketing team?"
+        },
+        {
+          "open": false,
+          "question": "Are software and services included together?"
+        }
+      ]
+    },
+    {
+      "menuLink": {
+        "closed": true,
+        "focus": null,
+        "hash": "#services"
+      }
+    },
+    {
+      "finalLayouts": [
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "dark",
+          "width": 1440
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "light",
+          "width": 1440
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "dark",
+          "width": 768
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "light",
+          "width": 768
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "dark",
+          "width": 390
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "light",
+          "width": 390
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "dark",
+          "width": 320
+        },
+        {
+          "headingOverflow": false,
+          "overflow": false,
+          "theme": "light",
+          "width": 320
+        }
+      ]
+    },
+    {
+      "mobileKeyboard": {
+        "focusId": "service-track",
+        "hiddenNavFocus": false
+      }
+    }
+  ]
+}

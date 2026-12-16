@@ -1,0 +1,65 @@
+{
+  "checks": [
+    {
+      "name": "desktop controls",
+      "switches": 1,
+      "icons": 1,
+      "pauseButtons": 0
+    },
+    {
+      "name": "dark transition",
+      "theme": "dark",
+      "icons": 1,
+      "busy": "false"
+    },
+    {
+      "name": "light transition",
+      "theme": "light",
+      "icons": 1,
+      "busy": "false"
+    },
+    {
+      "name": "keyboard and persistence",
+      "theme": "dark",
+      "stored": "dark"
+    },
+    {
+      "name": "mobile menu",
+      "switches": 1,
+      "icons": 1,
+      "overflow": false
+    },
+    {
+      "name": "reduced motion",
+      "transition": null,
+      "animationCount": 0
+    },
+    {
+      "name": "unsupported API fallback",
+      "theme": "light",
+      "busy": "false"
+    },
+    {
+      "name": "resize cancellation",
+      "theme": "dark",
+      "busy": "false"
+    },
+    {
+      "name": "scrolled keyboard toggle",
+      "scrollBefore": 2925,
+      "scrollAfter": 2925,
+      "focusRetained": true
+    },
+    {
+      "name": "rapid clicks",
+      "busy": "false",
+      "icons": 1
+    },
+    {
+      "name": "mask failure fallback",
+      "theme": "dark",
+      "busy": "false"
+    }
+  ],
+  "errors": []
+}

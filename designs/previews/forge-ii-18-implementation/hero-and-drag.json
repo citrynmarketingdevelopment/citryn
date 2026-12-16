@@ -1,0 +1,147 @@
+{
+  "heroReview": [
+    {
+      "theme": "dark",
+      "width": 320,
+      "height": 1015,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 237, 158, 0.65) 0px 0px 0.7px) drop-shadow(rgba(255, 212, 65, 0.5) 0px 0px 3.36px) drop-shadow(rgba(242, 188, 35, 0.24) 0px 0px 8.4px)"
+    },
+    {
+      "theme": "dark",
+      "width": 390,
+      "height": 953,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 237, 158, 0.65) 0px 0px 0.8385px) drop-shadow(rgba(255, 212, 65, 0.5) 0px 0px 4.0248px) drop-shadow(rgba(242, 188, 35, 0.24) 0px 0px 10.062px)"
+    },
+    {
+      "theme": "dark",
+      "width": 768,
+      "height": 766,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 237, 158, 0.65) 0px 0px 1.2864px) drop-shadow(rgba(255, 212, 65, 0.5) 0px 0px 6.17472px) drop-shadow(rgba(242, 188, 35, 0.24) 0px 0px 15.4368px)"
+    },
+    {
+      "theme": "dark",
+      "width": 1024,
+      "height": 680,
+      "cards": 2,
+      "side": true,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 237, 158, 0.65) 0px 0px 1.1392px) drop-shadow(rgba(255, 212, 65, 0.5) 0px 0px 5.46816px) drop-shadow(rgba(242, 188, 35, 0.24) 0px 0px 13.6704px)"
+    },
+    {
+      "theme": "dark",
+      "width": 1440,
+      "height": 680,
+      "cards": 2,
+      "side": true,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 237, 158, 0.65) 0px 0px 1.6px) drop-shadow(rgba(255, 212, 65, 0.5) 0px 0px 7.68px) drop-shadow(rgba(242, 188, 35, 0.24) 0px 0px 19.2px)"
+    },
+    {
+      "theme": "light",
+      "width": 320,
+      "height": 1015,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 0.98px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 4.48px)"
+    },
+    {
+      "theme": "light",
+      "width": 390,
+      "height": 953,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 1.1739px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 5.3664px)"
+    },
+    {
+      "theme": "light",
+      "width": 768,
+      "height": 766,
+      "cards": 2,
+      "side": false,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 1.80096px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 8.23296px)"
+    },
+    {
+      "theme": "light",
+      "width": 1024,
+      "height": 680,
+      "cards": 2,
+      "side": true,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 1.59488px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 7.29088px)"
+    },
+    {
+      "theme": "light",
+      "width": 1440,
+      "height": 680,
+      "cards": 2,
+      "side": true,
+      "overflow": false,
+      "phraseOverflow": false,
+      "glow": "drop-shadow(rgba(255, 220, 100, 0.3) 0px 0px 2.24px) drop-shadow(rgba(241, 193, 64, 0.24) 0px 0px 10.24px)"
+    }
+  ],
+  "rotation": {
+    "before": [
+      "0.515696",
+      "0",
+      "0",
+      "0.484304"
+    ],
+    "after": [
+      "0.0445947",
+      "0.955405",
+      "0",
+      "0"
+    ]
+  },
+  "drag": {
+    "start": 0,
+    "whileDragging": {
+      "left": 440,
+      "cursor": "grabbing"
+    },
+    "afterRelease": {
+      "left": 424,
+      "cursor": "grab"
+    },
+    "afterArrow": 848,
+    "accidentallyOpened": 0,
+    "dialogWorks": 1,
+    "outsideRelease": {
+      "left": 424,
+      "dragging": false,
+      "cursor": "grab"
+    },
+    "keyboard": {
+      "before": 848,
+      "after": 1208
+    },
+    "mobile": {
+      "overflow": false,
+      "direction": "column",
+      "cards": 6
+    }
+  },
+  "errors": []
+}

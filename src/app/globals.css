@@ -1,0 +1,107 @@
+/* Forge II tokens. Dark follows "13 • FORGE II"; light follows "13L • FORGE II • light" in home.pen.
+   The themes are art-directed separately rather than inverted. */
+/* Liquid chrome animation channels. Animated per element in home.module.css. */
+@property --chrome-shift { syntax:"<angle>"; inherits:false; initial-value:0deg; }
+@property --chrome-sheen { syntax:"<angle>"; inherits:false; initial-value:0deg; }
+@property --chrome-drift { syntax:"<angle>"; inherits:false; initial-value:0deg; }
+
+:root {
+  /* Keep these durations aligned with components/motion-tokens.ts (seconds). */
+  --motion-press:120ms; --motion-hover:200ms; --motion-change:260ms;
+  --motion-rest:320ms; --motion-entrance:420ms; --motion-ease:cubic-bezier(.22,1,.36,1);
+  --surface-highlight:rgb(255 255 255 / .42);
+  --cursor-light:rgb(255 255 255 / .38);
+  --icon-fill:rgb(128 101 0 / .09); --icon-edge:rgb(128 101 0 / .28);
+  color-scheme:light;
+  --bg:#f3f3f1; --ink:#111113; --muted:#5a5a61; --subtle:#76767e; --line:#dcdcdf;
+  --accent:#806500; --brand-gold:#f2cd4d;
+  /* Fills run bottom-to-top, as in the pen file (gradient rotation 0). */
+  --card:linear-gradient(0deg,#ffffff,#f6f6f7);
+  --primary-fill:linear-gradient(0deg,#18181a,#232426); --primary-ink:#f4f4f5;
+  --secondary-fill:linear-gradient(0deg,#ffffff,#f1f1f3); --secondary-ink:#111113;
+  /* Glass: a light blur with a tint, matched to the pen's Liquid Glass tints (#F3F3F1 at 55% and 65%). */
+  --glass:rgb(251 251 250 / .76); --glass-strong:rgb(248 248 247 / .77); --glass-edge:rgb(255 255 255 / .75);
+  --glass-filter:blur(2px) saturate(106%);
+  --glass-light:none;
+  --tile-bg:rgb(17 17 19 / .05); --tile-line:rgb(17 17 19 / .14);
+  --track:rgb(17 17 19 / .14);
+  --field-fallback:radial-gradient(70% 90% at 85% 10%,#ffe286 0%,transparent 60%),linear-gradient(135deg,#fdf6e9 0%,#f2b9d1 38%,#b6a0ea 64%,#ffde88 100%);
+  --field-shade:linear-gradient(90deg,rgb(253 252 250 / .78) 0%,rgb(253 252 250 / .5) 38%,rgb(253 252 250 / .12) 64%,rgb(253 252 250 / 0) 100%);
+  --hero-word:linear-gradient(180deg,#896311 5%,#a4780b 52%,#805b08 100%);
+  --hero-word-glow:drop-shadow(0 0 .035em rgb(255 220 100 / .3)) drop-shadow(0 0 .16em rgb(241 193 64 / .24));
+  --closing-field:radial-gradient(60% 80% at 50% 50%,rgb(243 243 241 / .9),rgb(243 243 241 / .35)),linear-gradient(120deg,#fafaf8,#e1e1e4 35%,#ffffff 55%,#cfcfd4 80%,#f4f4f2);
+  --band-field:radial-gradient(45% 60% at 20% 55%,#ffffff 0%,transparent 70%),linear-gradient(115deg,#ecece9 0%,#d4d4d8 32%,#f7f7f5 52%,#c9c9ce 78%,#eeeeec 100%);
+  --numeral:var(--accent);
+  --shadow:0 18px 40px rgb(17 17 19 / .07);
+  /* Liquid chrome palette, sampled from the Forge II render. Angles run clockwise from 9 o'clock,
+     so orange sits on the left, white across the top, and pastels at the lower left. */
+  --chrome-stops:#fc9836 0deg,#8c4820 8deg,#40211e 15deg,#2c1931 23deg,#251f4a 30deg,#213c82 41deg,#3059a3 52deg,#71b8ff 60deg,#b5ffff 67deg,#ffffff 75deg 158deg,#f3d6ce 165deg,#c8a48b 172deg,#9a7141 180deg,#b18bd9 187deg,#b39beb 195deg,#f0dc98 202deg,#debe6d 210deg,#b57e3e 218deg,#a5602c 228deg,#7a4226 236deg,#4a2c2a 244deg,#2a2f59 255deg,#2a5490 262deg,#41a1db 270deg,#8fc3ff 278deg,#a5bfff 285deg,#ddfcf5 292deg,#ffffff 300deg,#fff6ff 322deg,#d1ffff 332deg,#ffffd1 345deg,#ffff9c 353deg,#fc9836 360deg;
+  --gutter:clamp(20px,4.5vw,64px); --content:1312px;
+  --font:var(--font-geist),Arial,Helvetica,sans-serif;
+  --layer-scroll-blur:10; --layer-header:20;
+}
+:root[data-theme="dark"] {
+  --surface-highlight:rgb(255 239 177 / .07);
+  --cursor-light:rgb(255 229 139 / .12);
+  --icon-fill:rgb(242 205 77 / .1); --icon-edge:rgb(242 205 77 / .3);
+  color-scheme:dark;
+  --bg:#09090a; --ink:#f4f4f5; --muted:#b4b4bb; --subtle:#8e8e96; --line:#232326;
+  --accent:#f2cd4d;
+  --card:linear-gradient(0deg,#141416,#1c1d1f);
+  --primary-fill:linear-gradient(0deg,#18181a,#1e1f21);
+  --secondary-fill:linear-gradient(0deg,#18181a,#1e1f21); --secondary-ink:#f4f4f5;
+  /* #09090A tint at 55% (path cards) and 65% (service cards), including the glass's lift of the blacks. */
+  --glass:rgb(25 25 26 / .57); --glass-strong:rgb(17 17 18 / .67); --glass-edge:rgb(255 255 255 / .1);
+  --glass-filter:blur(2px) saturate(106%);
+  --glass-light:inset 0 8px 9px -7px rgb(255 255 255 / .1),inset 0 -8px 9px -7px rgb(255 255 255 / .07);
+  --tile-bg:rgb(244 244 245 / .06); --tile-line:rgb(244 244 245 / .2);
+  --track:rgb(244 244 245 / .15);
+  --field-fallback:radial-gradient(60% 80% at 85% 15%,#bb8c26 0%,transparent 60%),linear-gradient(135deg,#0b0b0d 0%,#453817 40%,#101012 62%,#d6aa3e 100%);
+  --field-shade:linear-gradient(90deg,rgb(9 9 10 / .94) 12%,rgb(9 9 10 / .72) 55%,rgb(9 9 10 / .06) 100%);
+  --hero-word:linear-gradient(180deg,#fff5bc 5%,#ffe269 48%,#edbb36 100%);
+  --hero-word-glow:drop-shadow(0 0 .025em rgb(255 237 158 / .65)) drop-shadow(0 0 .12em rgb(255 212 65 / .5)) drop-shadow(0 0 .3em rgb(242 188 35 / .24));
+  --closing-field:radial-gradient(60% 80% at 50% 50%,rgb(9 9 10 / .85),rgb(9 9 10 / .4)),linear-gradient(120deg,#0e0e10,#2c2c31 35%,#0e0e10 55%,#45454c 80%,#0e0e10);
+  --band-field:radial-gradient(45% 60% at 20% 55%,#3a3a40 0%,transparent 70%),linear-gradient(115deg,#0e0e10 0%,#2a2a2f 32%,#0e0e10 52%,#3a3a40 78%,#111114 100%);
+  --shadow:0 24px 50px rgb(0 0 0 / .35);
+}
+
+* { box-sizing:border-box; }
+html { scroll-behavior:smooth; scroll-padding-top:110px; background:var(--bg); }
+body { margin:0; background:var(--bg); color:var(--ink); font-family:var(--font); -webkit-font-smoothing:antialiased; }
+button,input,select { font:inherit; }
+button,a,select,summary { -webkit-tap-highlight-color:transparent; }
+button,select,summary { cursor:pointer; }
+a { color:inherit; text-decoration:none; }
+button { color:inherit; border:0; background:none; padding:0; }
+button:disabled { cursor:default; opacity:.5; }
+:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+h1,h2,h3,p { margin:0; }
+p { line-height:1.55; }
+::selection { background:var(--brand-gold); color:#111113; }
+.sr-only { position:absolute; width:1px; height:1px; margin:-1px; padding:0; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }
+.skip-link { position:fixed; top:8px; left:8px; z-index:100; transform:translateY(-200%); padding:14px; background:var(--brand-gold); color:#111113; border-radius:12px; }
+.skip-link:focus { transform:none; }
+@media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { animation:none!important; transition:none!important; } }
+:root[data-paused="true"] { scroll-behavior:auto; }
+:root[data-paused="true"] *,:root[data-paused="true"] *::before,:root[data-paused="true"] *::after { animation:none!important; transition:none!important; }
+
+/* An organic radial mask expands from the theme button over the incoming theme. */
+:root[data-theme-transition]::view-transition { pointer-events:none; }
+:root[data-theme-transition]::view-transition-group(root) { animation:none; }
+:root[data-theme-transition]::view-transition-image-pair(root) { isolation:isolate; }
+:root[data-theme-transition]::view-transition-old(root),
+:root[data-theme-transition]::view-transition-new(root) { mix-blend-mode:normal; animation:none; }
+:root[data-theme-transition]::view-transition-old(root) { z-index:1; }
+:root[data-theme-transition]::view-transition-new(root) {
+  z-index:2;
+  mask-image:var(--theme-ink-mask);
+  mask-repeat:no-repeat;
+  animation:theme-ink-radial 950ms cubic-bezier(.4,0,.2,1) both;
+}
+@keyframes theme-ink-radial {
+  from { mask-size:0px 0px; mask-position:var(--theme-origin); }
+  to { mask-size:var(--theme-mask-size); mask-position:var(--theme-mask-end); }
+}
+@media (prefers-reduced-motion:reduce) {
+  ::view-transition-group(root),::view-transition-old(root),::view-transition-new(root) { animation:none!important; }
+}
